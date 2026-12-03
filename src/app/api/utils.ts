@@ -2,7 +2,7 @@ import { Character } from '@/constants/characters';
 import { Message } from '@/utils/message';
 import { OpenAI } from 'openai';
 
-const MODEL = 'gpt-6.1-terra';
+const MODEL = 'gpt-6-luna';
 
 function getOpenAI() {
   const apiKey = process.env.OPENAI_API_KEY;
